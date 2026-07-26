@@ -2,4 +2,5 @@
 /// selectors.
 library;
 
+export 'src/countries.dart';
 export 'src/country.dart';
