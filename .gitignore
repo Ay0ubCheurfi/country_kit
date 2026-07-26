@@ -1,0 +1,22 @@
+# Dart / Flutter build output
+.dart_tool/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+pubspec.lock
+
+# Generated / machine-local
+**/android/local.properties
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/ephemeral/
+**/macos/Flutter/ephemeral/
+
+# Tooling artifacts
+graphify-out/
+
+# IDE / OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
