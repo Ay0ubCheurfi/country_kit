@@ -4,3 +4,5 @@ library;
 
 export 'src/countries.dart';
 export 'src/country.dart';
+export 'src/country_flag.dart';
+export 'src/flag_shape.dart';
