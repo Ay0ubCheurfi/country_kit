@@ -1,0 +1,24 @@
+name: country_kit
+description: >-
+  Country data + flag widgets for building phone pickers and country
+  selectors. ISO codes, dial codes, currencies, localized names, phone
+  masks, and SVG flags in circle, square, and rectangle shapes.
+version: 0.1.0
+homepage: https://github.com/Ay0ubCheurfi/country_kit
+repository: https://github.com/Ay0ubCheurfi/country_kit
+issue_tracker: https://github.com/Ay0ubCheurfi/country_kit/issues
+topics: [country, flags, phone, picker, svg]
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.0.10
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0

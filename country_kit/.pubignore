@@ -1,0 +1,11 @@
+build/
+graphify-out/
+example/build/
+example/android/
+example/ios/
+example/linux/
+example/macos/
+example/windows/
+example/web/
+example/*.iml
+**/.DS_Store
