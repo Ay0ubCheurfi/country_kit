@@ -1,0 +1,29 @@
+name: country_kit_example
+description: Demo app for country_kit — country selector and phone picker.
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+  flutter: ">=3.16.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  country_kit:
+    path: ../
+  country_kit_flags_circle:
+    path: ../../country_kit_flags_circle
+  country_kit_flags_square:
+    path: ../../country_kit_flags_square
+  country_kit_flags_rectangle:
+    path: ../../country_kit_flags_rectangle
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_svg: ^2.0.10
+
+flutter:
+  uses-material-design: true
