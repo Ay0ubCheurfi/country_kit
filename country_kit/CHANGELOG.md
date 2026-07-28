@@ -1,3 +1,40 @@
+## 0.3.0
+
+### Added
+
+- `SpecialFlag`, a model for the 29 extra non-ISO flags bundled in the asset
+  packages, carrying an English name, native name, search aliases and the
+  alpha-2 code of the country the flag belongs to.
+- `SpecialFlags.flags` (the full list, name-sorted), `SpecialFlags.codes`,
+  `SpecialFlags.byCode`, `SpecialFlags.search` and `SpecialFlags.byCountry`.
+  `SpecialFlags.search('scotland')` now finds the Scottish flag, which no
+  API could reach by name before. The search shares `Countries.search`'s
+  relevance scoring and diacritic folding, and returns `List<SpecialFlag>`,
+  never `List<Country>` — these entries have no dial code, currency or
+  continent, so they cannot reach a phone picker unless you opt in.
+- `Country.specialFlags`, shorthand for `SpecialFlags.byCountry(alpha2)`.
+- `Countries.byCurrency`: countries using an ISO 4217 code —
+  `byCurrency('EUR')` returns the eurozone.
+- `Countries.search` now resolves common English alternate names: `burma`,
+  `england`, `great britain`, `persia`, `east timor`, `czech republic`,
+  `usa` and `america` find their countries.
+- `SpecialFlags.northernCyprus` (`XC`), `.southOssetia` (`XO`) and
+  `.somaliland` (`XS`) — names identified from the bundled artwork.
+
+### Deprecated
+
+Nothing stops compiling in 0.3.0; all of the below are removed in 0.4.0.
+
+- `SpecialFlags.all` — use `SpecialFlags.codes` (same codes) or
+  `SpecialFlags.flags` (full objects).
+- `SpecialFlags.tibet` — `TB.svg` is byte-identical to `TV.svg` (Tuvalu) in
+  all three shape packages: the source icon set ships the Tuvaluan flag
+  under that code, not the Tibetan one. Use `Countries.byAlpha2('TV')`.
+- `SpecialFlags.bonaire` — `BQ` is a regular ISO 3166-1 country; use
+  `Countries.byAlpha2('BQ')`.
+- `SpecialFlags.xc`, `.xo`, `.xs` — renamed to `.northernCyprus`,
+  `.southOssetia`, `.somaliland`.
+
 ## 0.2.0
 
 ### Breaking
