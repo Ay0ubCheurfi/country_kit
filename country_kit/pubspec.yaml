@@ -3,7 +3,7 @@ description: >-
   Country data + flag widgets for building phone pickers and country
   selectors. ISO codes, dial codes, currencies, localized names, phone
   masks, and SVG flags in circle, square, and rectangle shapes.
-version: 0.1.0
+version: 0.2.0
 homepage: https://github.com/Ay0ubCheurfi/country_kit
 repository: https://github.com/Ay0ubCheurfi/country_kit
 issue_tracker: https://github.com/Ay0ubCheurfi/country_kit/issues
