@@ -2,6 +2,7 @@
 /// selectors.
 library;
 
+export 'src/continent.dart';
 export 'src/countries.dart';
 export 'src/country.dart';
 export 'src/country_flag.dart';
