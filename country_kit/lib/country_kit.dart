@@ -6,5 +6,6 @@ export 'src/continent.dart';
 export 'src/countries.dart';
 export 'src/country.dart';
 export 'src/country_flag.dart';
+export 'src/diacritics.dart';
 export 'src/flag_shape.dart';
 export 'src/special_flags.dart';
