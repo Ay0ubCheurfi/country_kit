@@ -87,7 +87,7 @@ is picked from the number's leading digits as the user types.
 
 ### Deprecated
 
-Nothing stops compiling in 0.3.0; all of the below are removed in 0.4.0.
+Nothing stops compiling in 0.3.0; all of the below are removed in 1.0.0.
 
 - `SpecialFlags.all` — use `SpecialFlags.codes` (same codes) or
   `SpecialFlags.flags` (full objects).

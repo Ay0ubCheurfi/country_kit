@@ -9,8 +9,8 @@ to emoji flags.
 
 ```yaml
 dependencies:
-  country_kit: ^0.1.0
-  country_kit_flags_circle: ^0.1.0
+  country_kit: ^1.0.0
+  country_kit_flags_circle: ^1.0.0
 ```
 
 ```dart

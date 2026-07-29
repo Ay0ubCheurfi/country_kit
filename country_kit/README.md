@@ -28,9 +28,9 @@ dependencies:
   country_kit: ^1.0.0
   # Add ONLY the flag shapes you render (~1 MB each). None needed for
   # emoji flags.
-  country_kit_flags_circle: ^0.1.0
-  country_kit_flags_rectangle: ^0.1.0
-  country_kit_flags_square: ^0.1.0
+  country_kit_flags_circle: ^1.0.0
+  country_kit_flags_rectangle: ^1.0.0
+  country_kit_flags_square: ^1.0.0
 ```
 
 Each shape lives in its own asset package so your app never bundles shapes it
