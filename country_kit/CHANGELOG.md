@@ -1,3 +1,67 @@
+## 1.0.0
+
+First stable release. Two breaking data-model changes land here — before
+the API freeze — plus the removals promised in 0.3.0.
+
+### Breaking: translations are now opt-in
+
+`Country.nameTranslations` no longer exists. Localized country names moved
+into per-language generated libraries under `package:country_kit/l10n/` and
+are registered at runtime:
+
+```dart
+import 'package:country_kit/l10n/fr.dart';
+
+void main() {
+  registerCountryNamesFr();
+  runApp(const MyApp());
+}
+```
+
+- `Country.nameIn('fr')` keeps its signature: it consults registered
+  languages and falls back to the English name — before registration it
+  returns the English name.
+- `Countries.search` matches translated names **only for registered
+  languages**. Unregistered exonyms (`allemagne`, `alemania`, ...) no longer
+  match out of the box; common *English* exonyms were promoted into the
+  built-in aliases instead (`holland`, `swaziland`, `uae`, `falklands`, and
+  a `turkey` → Türkiye fix).
+- Why: baked-in translations shipped ~24 languages × 250 names in every app
+  with no way to tree-shake them. Now unimported languages cost zero bytes,
+  which allowed growing coverage from 24 to **40 languages**.
+- Translations now come from Unicode CLDR (pinned tag) instead of
+  mledoze/countries. Visible differences: `sr` is Cyrillic (was Latin),
+  `pt` follows Brazilian conventions, `zh` is Simplified.
+- New API: `Countries.registerTranslations(languageCode, namesByAlpha2)`
+  (also usable with your own maps), `Countries.registeredTranslationLanguages`.
+
+### Breaking: multi-format phone masks
+
+`Country.phoneMask` (stored field) became `Country.phoneFormats` — a
+`List<PhoneFormat>`, each with a `mask` and optional `leadingDigits` regex
+from libphonenumber. 183 countries have more than one format; the right one
+is picked from the number's leading digits as the user types.
+
+- `Country.phoneMask` still exists as a getter for `phoneFormats.first.mask`
+  and behaves exactly as before, so most code — and the default formatting
+  of every example number — is unchanged.
+- `PhoneInputFormatter` now re-selects the format on every keystroke;
+  `PhoneInputFormatter.forCountry` picks this up automatically. The manual
+  `const PhoneInputFormatter(mask: ...)` constructor is unchanged, and a
+  `formats:` parameter was added.
+- `Country.formatPhoneNumber` routes through the same selection
+  (`selectPhoneFormat`, also exported).
+- Constructing a `Country` by hand: replace `phoneMask: '### ##'` with
+  `phoneFormats: [PhoneFormat(mask: '### ##')]`.
+
+### Removed (deprecated since 0.3.0)
+
+- `SpecialFlags.all` — use `SpecialFlags.codes` or `SpecialFlags.flags`.
+- `SpecialFlags.tibet` (`TB.svg` is the Tuvaluan flag in the source set).
+- `SpecialFlags.bonaire` (`BQ` is a regular ISO country).
+- `SpecialFlags.xc`/`.xo`/`.xs` — use `.northernCyprus`/`.southOssetia`/
+  `.somaliland`.
+
 ## 0.3.0
 
 ### Added
