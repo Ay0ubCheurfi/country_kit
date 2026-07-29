@@ -3,7 +3,7 @@ description: >-
   Circle SVG flag assets for the country_kit package. Depend on it only
   if your app renders circle flags; each shape ships separately to keep
   app size down.
-version: 0.1.0
+version: 1.0.0
 homepage: https://github.com/Ay0ubCheurfi/country_kit
 repository: https://github.com/Ay0ubCheurfi/country_kit
 issue_tracker: https://github.com/Ay0ubCheurfi/country_kit/issues
