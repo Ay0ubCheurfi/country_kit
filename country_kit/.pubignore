@@ -1,5 +1,7 @@
 build/
 graphify-out/
+tool/
+example/pubspec_overrides.yaml
 example/build/
 example/android/
 example/ios/

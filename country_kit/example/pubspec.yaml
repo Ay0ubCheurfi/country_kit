@@ -10,14 +10,10 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  country_kit:
-    path: ../
-  country_kit_flags_circle:
-    path: ../../country_kit_flags_circle
-  country_kit_flags_square:
-    path: ../../country_kit_flags_square
-  country_kit_flags_rectangle:
-    path: ../../country_kit_flags_rectangle
+  country_kit: ^1.0.0
+  country_kit_flags_circle: ^1.0.0
+  country_kit_flags_square: ^1.0.0
+  country_kit_flags_rectangle: ^1.0.0
 
 dev_dependencies:
   flutter_test:

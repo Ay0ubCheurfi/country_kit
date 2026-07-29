@@ -1,0 +1,13 @@
+# Resolves the example against this working tree instead of pub.dev.
+# example/pubspec.yaml carries hosted constraints so the copy bundled in the
+# published archive is resolvable; this file is excluded from that archive
+# via ../.pubignore.
+dependency_overrides:
+  country_kit:
+    path: ../
+  country_kit_flags_circle:
+    path: ../../country_kit_flags_circle
+  country_kit_flags_square:
+    path: ../../country_kit_flags_square
+  country_kit_flags_rectangle:
+    path: ../../country_kit_flags_rectangle
