@@ -1,3 +1,8 @@
+## 1.0.1
+
+Docs and metadata fix: add a README cover banner and trim the pubspec
+description to stay within pub.dev's 60-180 character display limit.
+
 ## 1.0.0
 
 First stable release. Two breaking data-model changes land here — before
