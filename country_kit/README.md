@@ -1,5 +1,7 @@
 # country_kit
 
+![country_kit](https://raw.githubusercontent.com/Ay0ubCheurfi/country_kit/main/country_kit/assets/country_kit_banner.jpg)
+
 Country data + flag widgets for Flutter. Everything you need to build phone
 country pickers, country selectors, currency lists — without shipping assets
 you don't use.
